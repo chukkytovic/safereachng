@@ -24,6 +24,7 @@ export interface StateContacts {
   last_reviewed: string
   priority?: string
   _stub?: boolean
+  emergency_112_unavailable?: boolean
   forces: Force[]
 }
 

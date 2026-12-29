@@ -56,14 +56,32 @@ export default async function StatePage({ params }: Props) {
         <p className="text-text-muted text-sm mt-1">Tap any number to call instantly</p>
       </div>
 
+      {contacts.emergency_112_unavailable && (
+        <div role="alert" className="mb-6 p-4 rounded-lg border border-danger-border bg-danger-light flex items-start gap-3">
+          <AlertTriangle className="w-5 h-5 text-danger shrink-0 mt-0.5" />
+          <div>
+            <p className="font-semibold text-danger text-sm">112 may not be answered in {contacts.state}</p>
+            <p className="text-text-secondary text-sm mt-0.5">
+              The 112 call centre here was officially listed as not operational in August 2026.
+              Do not rely on 112 alone. If it fails, call the direct lines below immediately.
+            </p>
+          </div>
+        </div>
+      )}
+
       {priorityBanner && (
         <div className="mb-6 p-4 rounded-lg border border-danger-border bg-danger-light flex items-start gap-3">
           <AlertTriangle className="w-5 h-5 text-danger shrink-0 mt-0.5" />
           <div>
             <p className="font-semibold text-danger text-sm">High-Risk State</p>
             <p className="text-text-secondary text-sm mt-0.5">
-              This state has documented active security incidents. Keep these numbers saved. Always try{' '}
-              <a href="tel:112" className="text-accent font-bold hover:underline">112</a> first if lines are busy.
+              This state has documented active security incidents. Keep these numbers saved.
+              {!contacts.emergency_112_unavailable && (
+                <>
+                  {' '}Always try{' '}
+                  <a href="tel:112" className="text-accent font-bold hover:underline">112</a> first if lines are busy.
+                </>
+              )}
             </p>
           </div>
         </div>

@@ -5,6 +5,7 @@
     "state": "Full state name e.g. 'Benue State'",
     "slug": "Lowercase, hyphenated state identifier e.g. 'benue'. Must match filename.",
     "last_reviewed": "ISO date when this file was last reviewed for accuracy e.g. '2025-08-01'",
+    "emergency_112_unavailable": "Optional boolean — true if the state's 112 call centre is officially reported as not operational. Shows a warning on the state page.",
     "forces": [
       {
         "name": "Full name of the unit or command",

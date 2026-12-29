@@ -12,7 +12,7 @@ SafeReach NG closes that gap. Emergency contacts for Police, Army, and NSCDC acr
 - One-tap call, SMS, or WhatsApp to the right command for your state
 - Report incidents with GPS coordinates sent directly from your phone
 - Save personal contacts for officers or units you know directly, stored on your device only
-- Free emergency lines work without airtime: 112 (all networks), 193 (Army), 09029164164 (NSCDC)
+- Free emergency lines work without airtime: 112 (all networks), 193 (Army), 199 (NSCDC)
 - Installable as a mobile app on Android and iPhone (PWA)
 
 ## Pages

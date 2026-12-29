@@ -1,4 +1,4 @@
-const CACHE = 'safereachng-v4'
+const CACHE = 'safereachng-v5'
 
 const OFFLINE_URLS = [
   '/',

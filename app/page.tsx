@@ -72,8 +72,8 @@ export default function HomePage() {
             Works free on MTN, Airtel, Glo, 9mobile, even without a SIM card.
             Army toll-free:{' '}
             <Link href="tel:193" className="text-accent font-semibold hover:underline">193</Link>.
-            NSCDC direct:{' '}
-            <Link href="tel:09029164164" className="text-accent font-semibold hover:underline">09029164164</Link>.
+            NSCDC hotline:{' '}
+            <Link href="tel:199" className="text-accent font-semibold hover:underline">199</Link>.
           </p>
         </div>
       </div>

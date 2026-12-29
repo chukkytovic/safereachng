@@ -18,7 +18,7 @@
       "is_free": false,
       "is_national": true,
       "source": "X.com @PoliceNG_CRU official account",
-      "verified": true,
+      "verified": false,
       "last_updated": "2026-05-07",
       "notes": "24/7 national complaint and emergency line. WhatsApp: 08057000003. Report police misconduct, harassment, or intimidation. For all 36 states."
     },
@@ -48,7 +48,7 @@
       "is_free": false,
       "is_national": true,
       "source": "army.mil.ng official website",
-      "verified": true,
+      "verified": false,
       "last_updated": "2026-03-31",
       "notes": "193 is the Nigerian Army toll-free emergency line. Army does not publish public phone numbers for individual divisions — contact via 112 or @HQNigerianArmy on X."
     },
@@ -85,17 +85,16 @@
       "type": "nscdc",
       "division": "National HQ, Abuja",
       "numbers": [
-        "199",
-        "09029164164"
+        "199"
       ],
       "x_handle": "@NSCDCOfficial",
       "x_url": "https://x.com/NSCDCOfficial",
       "is_free": true,
       "is_national": true,
-      "source": "nscdc.gov.ng official website — confirmed 2026",
-      "verified": true,
+      "source": "nscdc.gov.ng official website \u2014 199 is listed as the 24/7 emergency hotline",
+      "verified": false,
       "last_updated": "2026-03-31",
-      "notes": "199 is NSCDC official 24/7 hotline. 09029164164 is the direct incident report line. Both from official NSCDC website."
+      "notes": "NSCDC 24/7 emergency hotline, as listed on the official NSCDC website. The short code may not connect reliably on every network. If it fails, call your state police lines."
     },
     {
       "name": "Department of State Services (DSS)",
@@ -111,7 +110,7 @@
       "is_free": false,
       "is_national": true,
       "source": "dss.gov.ng official website",
-      "verified": true,
+      "verified": false,
       "last_updated": "2026-03-31",
       "notes": "Report terrorism, espionage, organized crime, separatist threats. NOT for everyday crime — use police for that."
     },
@@ -128,7 +127,7 @@
       "is_free": false,
       "is_national": true,
       "source": "nigerianqueries.com emergency helplines",
-      "verified": true,
+      "verified": false,
       "last_updated": "2026-03-31",
       "notes": "Disaster response, flood, fire, humanitarian emergencies."
     },
@@ -143,7 +142,7 @@
       "is_free": false,
       "is_national": true,
       "source": "nigerianadventures.com — from official NRCS releases",
-      "verified": true,
+      "verified": false,
       "last_updated": "2025-08-01",
       "notes": "First aid, disaster response, humanitarian medical services."
     }
